@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Desempenho</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500&display=swap');
+
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: linear-gradient(135deg, #06b56f, #f5f5f5); /* fundo preto discreto */
+      color: #00ff1e;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .cabecalho {
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #06b56f, #f5f5f5); /* fundo preto discreto */
+      box-shadow: 0 0 10px rgba(0, 7, 2, 0.6);
+      
+    }
+
+    .titulo {
+      font-size: 64px;
+      color: #03ff42;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: bold;
+      text-shadow: 
+    -2px -2px 0 #06b56f,
+     2px -2px 0 #06b56f,
+    -2px  2px 0 #06b56f,
+     2px  2px 0 #06b56f; /* cria efeito de borda */
+   }
+
+    .paragrafo {
+      font-size: 32px;
+      color: #080808;
+      margin-top: 10px;
+    }
+
+    .turmas, .extras {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .botao {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background-color: #03b72a; /* verde visível */
+      color: rgb(247, 244, 244);
+      font-size: 40px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .botao:hover {
+      transform: scale(1.05);
+      background-color: #a06bf5; 
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cabecalho">
+    <h1 class="titulo">Acompanhamento em tempo</h1>
+    <p class="paragrafo">Monitoramento da Aprendizagem em Matemática</p>
+  </div>
+
+  <div class="turmas">
+    <a href="https://seu-formulario.com" class="botao">Visão Geral 6°A</a>
+    <a href="https://lookerstudio.google.com/reporting/b3cd610f-3393-418b-92d1-b520a2f428eb" class="botao">Visão Geral 6°B</a>
+    <a href="https://lookerstudio.google.com/reporting/1b5cdbef-dc0a-4dd2-9658-35857ae76c99" class="botao">Visão Geral 6°C</a>
+  </div>
+
+  <div class="extras">
+    <!-- Botões adicionais -->
+    <a href="https://outro-link.com" class="botao">Outros</a>
+  </div>
+
+</body>
+</html>
